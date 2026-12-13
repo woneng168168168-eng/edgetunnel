@@ -10,3 +10,5 @@ routes = [
 [[kv_namespaces]]
 binding = "KV"
 id = "28c5317a5c654984827b973eb5423fbb"
+[vars]
+ADD = "https://woneng168168168-eng.github.io/gate/nodes.txt"
