@@ -1,8 +1,12 @@
-name = "v20251104"
+name = "svc-b9c1m4"
 main = "_worker.js"
-compatibility_date = "2025-11-04"
+compatibility_date = "2026-05-01"
 keep_vars = true
+workers_dev = false
+routes = [
+  { pattern = "sub.tw5n8k3x.dpdns.org", custom_domain = true }
+]
 
-#[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = ""				#KV数据库id
+[[kv_namespaces]]
+binding = "KV"
+id = "28c5317a5c654984827b973eb5423fbb"
